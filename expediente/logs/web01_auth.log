@@ -1,0 +1,63 @@
+Nov 12 08:23:04 web01 CRON[3038]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 12 08:35:20 web01 systemd[1]: Started Daily apt download activities.
+Nov 12 10:02:43 web01 apache2[812]: GET /index.php 200 from 10.0.40.113
+Nov 12 10:05:26 web01 CRON[9689]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 12 10:52:49 web01 apache2[812]: GET /index.php 200 from 10.0.40.199
+Nov 12 12:08:36 web01 sshd[2367]: Connection closed by 10.0.10.38 port 52964 [preauth]
+Nov 12 12:29:37 web01 CRON[5347]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 12 13:10:38 web01 sshd[2827]: Connection closed by 10.0.10.44 port 41947 [preauth]
+Nov 12 13:22:40 web01 apache2[812]: GET /index.php 200 from 10.0.40.199
+Nov 12 16:33:48 web01 systemd[1]: Started Daily apt download activities.
+Nov 12 17:35:05 web01 sshd[4709]: Connection closed by 10.0.10.33 port 47164 [preauth]
+Nov 12 17:39:28 web01 apache2[812]: GET /index.php 200 from 10.0.40.76
+Nov 12 18:17:15 web01 sshd[5962]: Connection closed by 10.0.10.44 port 54336 [preauth]
+Nov 12 18:48:34 web01 sshd[4131]: Connection closed by 10.0.10.31 port 57465 [preauth]
+Nov 12 18:53:16 web01 systemd[1]: Started Daily apt download activities.
+Nov 13 08:06:01 web01 CRON[6810]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 13 08:33:49 web01 sshd[3120]: Connection closed by 10.0.10.50 port 47899 [preauth]
+Nov 13 08:42:52 web01 apache2[812]: GET /index.php 200 from 10.0.40.245
+Nov 13 08:43:17 web01 systemd[1]: Started Daily apt download activities.
+Nov 13 09:03:09 web01 systemd[1]: Started Daily apt download activities.
+Nov 13 10:15:36 web01 sshd[9100]: Connection closed by 10.0.10.46 port 57472 [preauth]
+Nov 13 10:28:20 web01 CRON[2525]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 13 10:40:07 web01 apache2[812]: GET /index.php 200 from 10.0.40.203
+Nov 13 10:44:24 web01 apache2[812]: GET /index.php 200 from 10.0.40.51
+Nov 13 11:08:38 web01 CRON[8818]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 13 11:17:38 web01 systemd[1]: Started Daily apt download activities.
+Nov 13 11:35:14 web01 apache2[812]: GET /index.php 200 from 10.0.40.146
+Nov 13 12:52:53 web01 apache2[812]: GET /index.php 200 from 10.0.40.30
+Nov 13 12:53:45 web01 apache2[812]: GET /index.php 200 from 10.0.40.42
+Nov 13 12:57:12 web01 systemd[1]: Started Daily apt download activities.
+Nov 13 13:27:20 web01 systemd[1]: Started Daily apt download activities.
+Nov 13 13:33:39 web01 apache2[812]: GET /index.php 200 from 10.0.40.202
+Nov 13 14:08:52 web01 apache2[812]: GET /index.php 200 from 10.0.40.139
+Nov 13 14:37:41 web01 CRON[2402]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 13 15:07:45 web01 systemd[1]: Started Daily apt download activities.
+Nov 13 15:14:16 web01 apache2[812]: GET /index.php 200 from 10.0.40.212
+Nov 13 15:35:18 web01 apache2[812]: GET /index.php 200 from 10.0.40.106
+Nov 13 15:45:52 web01 CRON[1541]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 13 15:48:29 web01 apache2[812]: GET /index.php 200 from 10.0.40.25
+Nov 13 17:02:11 web01 sshd[4412]: Accepted password for lortega from 10.0.10.23 port 51522 ssh2
+Nov 13 17:15:40 web01 sudo: lortega : TTY=pts/0 ; PWD=/home/lortega ; USER=root ; COMMAND=/usr/bin/systemctl stop apache2
+Nov 13 17:19:56 web01 apache2[812]: GET /index.php 200 from 10.0.40.76
+Nov 13 17:20:02 web01 sudo: lortega : TTY=pts/0 ; PWD=/home/lortega ; USER=root ; COMMAND=/usr/bin/systemctl start apache2
+Nov 13 17:40:55 web01 sshd[4412]: pam_unix(sshd:session): session closed for user lortega
+Nov 13 18:01:58 web01 CRON[3355]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 13 18:22:22 web01 CRON[4788]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 13 18:35:18 web01 CRON[2210]: (root) CMD (/usr/local/bin/backup_web.sh)
+Nov 13 18:51:59 web01 systemd[1]: Started Daily apt download activities.
+Nov 13 19:00:36 web01 systemd[1]: Started Daily apt download activities.
+Nov 13 19:24:32 web01 apache2[812]: GET /index.php 200 from 10.0.40.241
+Nov 13 19:26:45 web01 sshd[6569]: Connection closed by 10.0.10.35 port 55727 [preauth]
+Nov 13 19:31:56 web01 apache2[812]: GET /index.php 200 from 10.0.40.159
+Nov 13 19:40:28 web01 systemd[1]: Started Daily apt download activities.
+Nov 13 19:40:58 web01 apache2[812]: GET /index.php 200 from 10.0.40.7
+Nov 13 19:51:22 web01 sshd[3364]: Connection closed by 10.0.10.49 port 57224 [preauth]
+Nov 13 20:17:22 web01 apache2[812]: GET /index.php 200 from 10.0.40.123
+Nov 13 20:25:59 web01 apache2[812]: GET /index.php 200 from 10.0.40.8
+Nov 13 20:36:42 web01 apache2[812]: GET /index.php 200 from 10.0.40.166
+Nov 13 21:29:36 web01 sshd[6652]: Connection closed by 10.0.10.52 port 44170 [preauth]
+Nov 13 22:49:03 web01 sshd[5120]: Accepted password for mant_tecnored from 10.0.20.57 port 49210 ssh2
+Nov 13 22:50:12 web01 sudo: mant_tecnored : TTY=pts/0 ; PWD=/home/mant_tecnored ; USER=root ; COMMAND=/usr/bin/rm -rf /var/backups/web
+Nov 13 22:51:20 web01 sudo: mant_tecnored : TTY=pts/0 ; PWD=/home/mant_tecnored ; USER=root ; COMMAND=/usr/sbin/shutdown -h now
+Nov 13 22:51:21 web01 systemd-logind[640]: System is powering down.

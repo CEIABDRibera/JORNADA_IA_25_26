@@ -1,0 +1,12 @@
+De: Lucía Ortega <lucia.ortega@alumnos.iessierraclara.example>
+Para: Marta Iglesias <m.iglesias@iessierraclara.example>
+Fecha: viernes, 13 de noviembre de 2026, 16:50
+Asunto: Práctica de Apache en WEB01
+
+Hola, Marta:
+
+Como hablamos, voy a hacer la práctica de la FCT en WEB01 de 17:00 a 18:00 desde el aula 2.4.
+Pararé Apache un par de minutos para probar la configuración nueva y lo vuelvo a arrancar.
+Entro con mi usuario lortega.
+
+Lucía Ortega (2.º ASIR)

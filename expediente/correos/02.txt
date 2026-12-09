@@ -1,0 +1,12 @@
+De: Sergio Bastida <s.bastida@iessierraclara.example>
+Para: Departamento de Informática <informatica@iessierraclara.example>
+Fecha: martes, 10 de noviembre de 2026, 18:40
+Asunto: WEB01, otra vez
+
+Compañeros:
+
+Hoy la web del centro ha vuelto a ir lentísima en plena clase de DAW. WEB01 es una reliquia.
+Ojalá desapareciera de una vez y la dirección se viera obligada a comprarnos un servidor
+decente o a pasar la web a la nube. Lo propondré en la próxima reunión de departamento.
+
+Sergio

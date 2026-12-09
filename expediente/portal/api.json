@@ -1,0 +1,92 @@
+{
+  "/estado": {
+    "servicio": "web del centro (WEB01)",
+    "eventos": [
+      {
+        "hora": "2026-11-13T17:15:41",
+        "estado": "caida",
+        "detalle": "Apache detenido"
+      },
+      {
+        "hora": "2026-11-13T17:20:03",
+        "estado": "operativa",
+        "detalle": "Apache en marcha"
+      },
+      {
+        "hora": "2026-11-13T22:51:21",
+        "estado": "caida",
+        "detalle": "el servidor no responde"
+      },
+      {
+        "hora": "2026-11-14T08:00:00",
+        "estado": "caida",
+        "detalle": "el servidor no responde"
+      }
+    ]
+  },
+  "/visitas": [
+    {
+      "fecha": "2026-11-11",
+      "visitante": "Iván Roca",
+      "empresa": "TecnoRed Levante",
+      "motivo": "cambio de baterías del SAI del CPD",
+      "autoriza": "Marta Iglesias",
+      "hora_prevista": "10:00-12:30",
+      "hora_entrada": "09:55",
+      "hora_salida": "12:31"
+    },
+    {
+      "fecha": "2026-11-12",
+      "visitante": "Pilar Soler",
+      "empresa": "Limpiezas Albor",
+      "motivo": "limpieza de cristales",
+      "autoriza": "Secretaría",
+      "hora_prevista": "16:00-18:00",
+      "hora_entrada": "16:02",
+      "hora_salida": "17:48"
+    },
+    {
+      "fecha": "2026-11-13",
+      "visitante": "Iván Roca",
+      "empresa": "TecnoRed Levante",
+      "motivo": "calibrar SAI del CPD",
+      "autoriza": "Marta Iglesias",
+      "hora_prevista": "18:00-20:00",
+      "hora_entrada": null,
+      "hora_salida": null,
+      "nota": "El visitante no se presentó en conserjería."
+    }
+  ],
+  "/avisos": [
+    {
+      "fecha": "2026-11-10",
+      "texto": "El martes 17 vendrá la empresa del control de accesos a dar de baja tarjetas perdidas."
+    },
+    {
+      "fecha": "2026-11-14",
+      "texto": "La web del centro no está disponible. Avisos provisionales en este portal."
+    }
+  ],
+  "/personal": [
+    {
+      "nombre": "Marta Iglesias",
+      "puesto": "Coordinadora TIC",
+      "correo": "m.iglesias@iessierraclara.example"
+    },
+    {
+      "nombre": "Sergio Bastida",
+      "puesto": "Profesor de DAW",
+      "correo": "s.bastida@iessierraclara.example"
+    },
+    {
+      "nombre": "Raúl Fenoll",
+      "puesto": "Conserje (tarde y noche)",
+      "correo": "conserjeria@iessierraclara.example"
+    },
+    {
+      "nombre": "Elena Mas",
+      "puesto": "Profesora de ASIR",
+      "correo": "e.mas@iessierraclara.example"
+    }
+  ]
+}

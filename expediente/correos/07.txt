@@ -1,0 +1,14 @@
+De: Dirección <direccion@iessierraclara.example>
+Para: TecnoRed Levante <administracion@tecnored-levante.example>
+CC: Marta Iglesias <m.iglesias@iessierraclara.example>
+Fecha: lunes, 9 de noviembre de 2026, 12:45
+Asunto: No renovación del contrato de mantenimiento
+
+Estimados señores:
+
+Les comunicamos que el contrato de mantenimiento informático con TecnoRed Levante no se
+renovará a partir del 1 de enero de 2027. Les agradecemos que completen las tareas pendientes
+de noviembre y diciembre.
+
+Atentamente,
+La Dirección del IES Sierra Clara

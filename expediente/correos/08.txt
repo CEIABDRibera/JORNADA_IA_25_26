@@ -1,0 +1,18 @@
+De: Raúl Fenoll <conserjeria@iessierraclara.example>
+Para: Dirección <direccion@iessierraclara.example>
+CC: Marta Iglesias <m.iglesias@iessierraclara.example>
+Fecha: sábado, 14 de noviembre de 2026, 08:20
+Asunto: URGENTE: falta un servidor en el CPD
+
+Buenos días:
+
+Al abrir el CPD esta mañana para la revisión de los sábados he visto que el hueco del rack
+donde estaba WEB01 está vacío. Los cables están desconectados, no arrancados. La puerta del
+CPD estaba cerrada y no había nada forzado.
+
+Anoche hice mi ronda normal: edificio B sobre las 22:30 y edificio A a las 23:30. Hacia las
+23:15, desde el edificio B, vi una furgoneta blanca con el portón abierto junto al muelle
+de carga. Pensé que eran los del mantenimiento, que suelen aparcar ahí, y no le di importancia.
+
+Raúl Fenoll
+Conserje
